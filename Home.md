@@ -1,1 +1,1 @@
-Welcome to the BroadLib wiki!
+[Output of the example console app](https://github.com/SilverfoxSystems/BroadLib/wiki/Output-of-the-example-console-app)
